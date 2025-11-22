@@ -1,0 +1,16 @@
+{
+  "run_name": "baseline_1gpu_bs256",
+  "parallel": "data",
+  "samples_target": 50000,
+  "wall_time_to_k": 15.564949750900269,
+  "loss_at_k": 1.5166442394256592,
+  "throughput_last_epoch": 5383.879082270467,
+  "gpu_summary": {
+    "0": {
+      "util_avg": 9.11864406779661,
+      "mem_used_avg": 1949.7713983050849,
+      "mem_used_max": 1964.9375,
+      "mem_total": 32607.0
+    }
+  }
+}

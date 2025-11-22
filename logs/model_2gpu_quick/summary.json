@@ -1,0 +1,22 @@
+{
+  "run_name": "model_2gpu_quick",
+  "parallel": "model",
+  "samples_target": 50000,
+  "wall_time_to_k": 10.454602718353271,
+  "loss_at_k": 1.563439965248108,
+  "throughput_last_epoch": 5779.5856130772645,
+  "gpu_summary": {
+    "0": {
+      "util_avg": 9.25,
+      "mem_used_avg": 1332.8958333333333,
+      "mem_used_max": 1344.9375,
+      "mem_total": 32607.0
+    },
+    "1": {
+      "util_avg": 2.9166666666666665,
+      "mem_used_avg": 1197.5625,
+      "mem_used_max": 1208.9375,
+      "mem_total": 32607.0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "run_name": "pipeline_2gpu_b12-10_c8_bs256",
+  "parallel": "pipeline",
+  "samples_target": 50000,
+  "wall_time_to_k": 68.71895933151245,
+  "loss_at_k": 1.8927303552627563,
+  "throughput_last_epoch": 740.2829148464687,
+  "gpu_summary": {
+    "0": {
+      "util_avg": 4.045859305431879,
+      "mem_used_avg": 1383.9045525378451,
+      "mem_used_max": 1554.9375,
+      "mem_total": 32607.0
+    },
+    "1": {
+      "util_avg": 4.379786286731968,
+      "mem_used_avg": 1313.7335819234195,
+      "mem_used_max": 2196.9375,
+      "mem_total": 32607.0
+    }
+  }
+}

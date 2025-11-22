@@ -1,0 +1,12 @@
+# Core
+torch
+torchvision
+
+# Pipeline parallel (preferred)
+torchgpipe
+
+# GPU metrics (NVML)
+nvidia-ml-py3
+
+# Optional: experiment tracking (if Internet is available)
+wandb

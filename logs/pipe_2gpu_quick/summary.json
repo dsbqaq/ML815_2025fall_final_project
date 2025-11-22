@@ -1,0 +1,22 @@
+{
+  "run_name": "pipe_2gpu_quick",
+  "parallel": "pipeline",
+  "samples_target": 50000,
+  "wall_time_to_k": 50.13768720626831,
+  "loss_at_k": 1.8001171350479126,
+  "throughput_last_epoch": 1034.6515507910412,
+  "gpu_summary": {
+    "0": {
+      "util_avg": 3.704379562043796,
+      "mem_used_avg": 1373.5579379562043,
+      "mem_used_max": 1532.9375,
+      "mem_total": 32607.0
+    },
+    "1": {
+      "util_avg": 5.364963503649635,
+      "mem_used_avg": 1314.6674270072992,
+      "mem_used_max": 2218.9375,
+      "mem_total": 32607.0
+    }
+  }
+}

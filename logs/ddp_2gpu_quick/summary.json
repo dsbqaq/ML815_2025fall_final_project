@@ -1,0 +1,16 @@
+{
+  "run_name": "ddp_2gpu_quick",
+  "parallel": "data",
+  "samples_target": 50000,
+  "wall_time_to_k": 27.399106979370117,
+  "loss_at_k": 1.663720726966858,
+  "throughput_last_epoch": 2174.5053301899957,
+  "gpu_summary": {
+    "0": {
+      "util_avg": 25.735537190082646,
+      "mem_used_avg": 1506.6198347107438,
+      "mem_used_max": 1513.0,
+      "mem_total": 32607.0
+    }
+  }
+}
